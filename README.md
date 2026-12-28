@@ -17,6 +17,9 @@ words. This repo is those words, complete:
 background. Respectful آپ register; placeholders (`{wallet}`, `{account}`, `{count}`…)
 and brand names preserved.
 
+Native-speaker reviewed 26 Dec 2026 — keys, placeholders and RTL rendering checked; seven wording tweaks applied.
+
+
 ## Usage
 
 ```tsx
